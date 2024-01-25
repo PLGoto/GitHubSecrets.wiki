@@ -1,7 +1,7 @@
 <ul>
   <li>PLG
     <ul>
-      <li>Sub-page</li>
+      <li>[PLG Test](https://github.com/PLGoto/GitHubSecrets/wiki/PLG-Test)</li>
       <li>Sub-page two</li>
     </ul>
 </li>
